@@ -1,7 +1,6 @@
-public class PrintOOPS
+public class OOPSBanner
 {
-public static void main(String args[])
-{
-System.out.println("OOPS");
-}
-}
+	public static void main()
+	{
+		System.out.println(" ***** "+""+" ***** "+""+" ******* "+""+" ********");
+		
